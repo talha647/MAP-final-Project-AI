@@ -106,7 +106,6 @@ This structure makes it easier for users to find jobs according to their interes
 The application calculates a **Match Percentage** between the user's profile and available jobs.
 
 The matching system considers different factors such as:
-
 - User interests
 - Skills
 - Education

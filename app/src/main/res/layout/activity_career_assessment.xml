@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Career Assessment"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#212121" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Answer these questions to calibrate your AI job recommendation engine."
+            android:textSize="14sp"
+            android:textColor="#757575"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="24dp" />
+
+        <CheckBox
+            android:id="@+id/cbComputer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Computer &amp; IT work"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbEngineering"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Engineering &amp; Technical work"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbMedical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Medical &amp; Healthcare work"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbPhysical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Physical / Outdoor / Field work"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbCreative"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Creative &amp; Design work"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbCommunication"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Communication &amp; Media work"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbAnalytical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Analytical &amp; Science Research work"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbManagement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Management &amp; Business Leadership"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+        <CheckBox
+            android:id="@+id/cbRemote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I prefer Remote Work possibilities"
+            android:textSize="16sp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSubmitAssessment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Complete Assessment &amp; View Recommendations"
+            android:padding="12dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+</ScrollView>

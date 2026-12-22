@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="start"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="6dp">
+
+    <ImageView
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@android:drawable/ic_menu_manage"
+        app:tint="@color/primary"
+        android:background="#EFF6FF"
+        android:padding="6dp"
+        android:layout_marginEnd="8dp"
+        android:contentDescription="AI Avatar" />
+
+    <TextView
+        android:id="@+id/tvAiMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_chat_ai"
+        android:textColor="@color/text_primary"
+        android:textSize="15sp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="10dp"
+        android:maxWidth="280dp"
+        android:text="AI message"
+        android:lineSpacingExtra="3dp" />
+
+</LinearLayout>
